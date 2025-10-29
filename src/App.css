@@ -1,0 +1,13 @@
+.all {
+  display: grid;
+  min-height: 100vh;
+  grid-template-rows: auto 1fr auto;
+}
+
+.prevent-select {
+  user-select: none;
+}
+
+.clickable {
+  cursor: pointer;
+}

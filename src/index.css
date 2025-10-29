@@ -1,0 +1,21 @@
+:root {
+  --color-main: #3200C3;
+  --color-light-blue: #8AA7FF;
+  --color-lighter-blue: #B8C9FF;
+}
+
+body {
+  margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Jersey 10', sans-serif;
+  font-style: normal;
+  margin: 0;
+  color: var(--color-main);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
